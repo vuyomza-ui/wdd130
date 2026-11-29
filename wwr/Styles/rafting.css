@@ -238,8 +238,8 @@ article {
 
 .form-item {
     display: flex;
-    flex-direction: colunm;
-    margin-bottom: 18px
+    flex-direction: column;
+    margin-bottom: 18px;
 }
 
 .form-item label,
@@ -339,7 +339,7 @@ footer p {
     }
 
     nav ul {
-        flex-direction: colunm;
+        flex-direction: column;
         gap: 5px;
     }
 
@@ -348,7 +348,7 @@ footer p {
     }
 
     .employee-gallery {
-        flex-direction: columns;
+        flex-direction: column;
     }
 
     .employee-gallery figure {
